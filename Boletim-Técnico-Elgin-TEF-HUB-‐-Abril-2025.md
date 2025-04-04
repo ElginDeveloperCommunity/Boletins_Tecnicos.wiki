@@ -72,14 +72,14 @@ Para finalizar, você já ouviu o termo _anamnese_?
 Resumidamente, é o processo investigativo que são feito pelo médico no início da sua consulta. Ao perguntar sobre sintomas, o profissional monta um cenário provável, que é confirmado pelos exames realizados em seguida. Quanto mais detalhados os exames e as informações do paciente, mais eficaz será o tratamento.
 
 Dentro o processo de _anamnese_ do chamado, o arquivo de log faz o papel dos exames. Ele, juntamente com uma descrição detalhada, permite que o analista identifique rapidamente a cauda do problema e aplique a solução mais eficaz. Para agilizar esse processo, desenvolvemos um aplicativo que coleta os logs necessários e envia para a equipe de suporte. Saiba como funciona [aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Envio-de-logs)
-
- 
+<br/>
+<br/>
 
 Ficou com alguma dúvida? Nossos analistas estão à disposição no WhatsApp em wa.me/+5511998519559.
-
+<br/>
 Queremos ouvir você! As informações nos boletins técnicos estão sendo úteis? Sentiu falta de algo ou de algum assunto específico? Mande um e-mail para marlon.muniz@elgin.com.br com as suas opiniões!
-
- 
+<br/>
+ <br/>
 
 Abraço e até a próxima,
 <br/>
