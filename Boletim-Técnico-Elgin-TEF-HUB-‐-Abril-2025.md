@@ -1,26 +1,34 @@
-Olá parceiro de software e revenda Elgin TEF HUB!
-  
-Vamos às novidades desse mês, começando pela principal: O novo formato dos boletins técnicos!
+## **Olá parceiro de software e revenda Elgin TEF HUB!**
+<br/>
+
+Vamos às novidades desse mês, começando pela principal **O novo formato dos boletins técnicos!**
+<br/>
 À partir de agora, concentraremos as comunicações aqui mesmo em nosso GitHub oficial, permitindo o fácil acesso à cada nova edição e ao histórico dos envios.
   
-Falando em novidade, lançamos na Autocom 2025 o *suporte estendido para revendas TEF da Elgin*. Agora das 19h às 22h funciona o plantão para casos críticos, onde ajudaremos à resolver qualquer interrupção no processamento de transações do seu cliente. Se quiser aderir ao serviço, basta falar com o seu gerente comercial TEF e utilizar o mesmo canal de suporte que você já conhece.
+Falando em novidade, lançamos na Autocom 2025 o **suporte estendido para revendas TEF da Elgin**. Agora das 19h às 22h funciona o plantão para casos críticos, onde ajudaremos à resolver qualquer interrupção no processamento de transações do seu cliente. Para aderir ao serviço, basta falar com o seu gerente comercial TEF e utilizar o mesmo canal de suporte que você já conhece.
 
 <br/>
-<br/>
-  
-> LEMBRETE: Garanta que seu cliente está com a versão mais recente do instalador, sempre disponível [aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/ELGIN%20TEF%20HUB/Instaladores%20Windows). Você parceiro que utiliza o TEF HUB na comunicação via DLL, após a atualização do pacote, lembre-se de também atualizar a versão da DLL que está no pacote do seu aplicativo comercial!
+
+> [!IMPORTANT]
+> Garanta que seu cliente está com a versão mais recente do instalador, sempre disponível [aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/ELGIN%20TEF%20HUB/Instaladores%20Windows). Você parceiro que utiliza o TEF HUB na comunicação via DLL, após a atualização do pacote, lembre-se de também atualizar a versão da DLL que está no pacote do seu aplicativo comercial!
 <br/>
 
 Aproveitamos para reforçar os treinamentos completos TEF no formato de vídeo sob demanda! Abaixo os links dos treinamentos e os tópicos abordados em cada um:
     
-### [Treinamento Elgin TEF HUB:](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-HUB%5D-Treinamento-completo)  
+### [Treinamento Elgin TEF HUB](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-HUB%5D-Treinamento-completo)  
  
-### [Treinamento TEF Elgin:](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BTEF-Elgin%5D-Treinamento-Completo)  
+### [Treinamento TEF Elgin](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BTEF-Elgin%5D-Treinamento-Completo)  
 
-### [Treinamento SiTEF Elgin:](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Treinamento-completo)  
+### [Treinamento SiTEF Elgin](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Treinamento-completo)  
   
 <br/>
-Para finalizar, você já ouviu o termo _anamnese_?
+
+> [!WARNING]
+> A data de encerramento do serviço SiTef On-Premise (Sitef local) está chegando. Evite a interrupção dos pagamentos nos seus clientes garantindo que os PDV estejam **liberados e atualizados antes de Maio de 2025.**
+
+<br/>
+
+Para finalizar, você já ouviu o termo *anamnese*?
 
 São as perguntas feitas pelo médico no início da consulta, buscando saber mais sobre sintomas, histórico familiar e exames anteriores. Quanto mais detalhadas as informações do paciente, mais eficaz será o tratamento.
 
@@ -31,7 +39,7 @@ Ao iniciar o ELT no PDV do seu cliente final, será gerado um código seguro que
 <br/>
 <br/>
 
-Ficou com alguma dúvida? Nossos analistas estão à disposição no WhatsApp em wa.me/+5511998519559.
+Ficou com alguma dúvida? Nossos analistas estão à disposição no [WhatsApp](https://wa.me/+5511998519559).
 <br/>
 Queremos ouvir você! As informações nos boletins técnicos estão sendo úteis? Sentiu falta de algo ou de algum assunto específico? Mande um e-mail para marlon.muniz@elgin.com.br com as suas opiniões!
 <br/>
