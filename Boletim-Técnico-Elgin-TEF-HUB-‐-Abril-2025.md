@@ -5,7 +5,7 @@ Vamos às novidades desse mês, começando pela principal **O novo formato dos b
 <br/>
 À partir de agora, concentraremos as comunicações aqui mesmo em nosso GitHub oficial, permitindo o fácil acesso à cada nova edição e ao histórico dos envios.
   
-Falando em novidade, lançamos na Autocom 2025 o **suporte estendido para revendas TEF da Elgin**. Agora das 19h às 22h funciona o plantão para casos críticos, onde ajudaremos à resolver qualquer interrupção no processamento de transações do seu cliente. Para aderir ao serviço, basta falar com o seu gerente comercial TEF e utilizar o mesmo canal de suporte que você já conhece.
+Falando em novidade, lançamos na Autocom 2025 o **suporte estendido para revendas TEF da Elgin**. Agora de segunda à sexta, das 19h às 22h, sábados das 13h às 20h e domingos das 10h às 20h, funciona o plantão para casos críticos, onde ajudaremos à resolver qualquer interrupção no processamento de transações do seu cliente. Para aderir ao serviço, basta falar com o seu gerente comercial TEF e utilizar o mesmo canal de suporte que você já conhece.
 
 <br/>
 
