@@ -34,7 +34,7 @@ Falando do Elgin TEF HUB, liberamos atualizações com melhorias para as versõe
 > Você parceiro que utiliza o TEF HUB na comunicação via DLL, após a atualização do pacote, lembre-se de atualizar também a versão da DLL que está no pacote do seu aplicativo comercial!
 <br/>
 
-- **<ins>ETH Android (versão 02.00.01):</ins>**  
+- **<ins>App ETH Android para uso com Intent(versão 02.00.01):</ins>**  
   - Compatibilidade estendida até o Android 15.  
   - Estabilidade e velocidade de comunicação com o pinpad.  
 
